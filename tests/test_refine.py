@@ -2,9 +2,9 @@ import math
 
 import torch
 
-from refine.Tracker import Tracker
-from refine.TSYDD import NDS
-from refine.iou_giou_matching import GIoU, iou
+from methods.refine_tracking import NDS
+from methods.refine_tracking.matching import GIoU, iou
+from methods.refine_tracking.tracker import Tracker
 
 
 def test_iou_for_identical_and_disjoint_boxes():
@@ -31,4 +31,3 @@ def test_nds_preserves_non_target_rows_on_first_frame():
     detections = torch.tensor([[0, 0, 10, 10, 0.9, 0], [1, 1, 5, 5, 0.8, 1]])
     refined = NDS().refine_box(detections, update_class_id=0)
     assert torch.equal(refined, detections)
-
