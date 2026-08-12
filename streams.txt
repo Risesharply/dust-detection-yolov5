@@ -1,0 +1,4 @@
+rtmp://ns8.indexforce.com/home/mystream
+rtmp://ns8.indexforce.com/home/mystream
+rtmp://ns8.indexforce.com/home/mystream
+rtmp://ns8.indexforce.com/home/mystream
