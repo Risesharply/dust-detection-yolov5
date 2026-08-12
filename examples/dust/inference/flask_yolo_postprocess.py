@@ -3,7 +3,7 @@ import queue
 
 import torch
 import time
-import yolov5_det
+from examples.dust.inference import yolov5_det
 import threading
 from refine.TSYDD import NDS
 from utils.plots import plot_one_box

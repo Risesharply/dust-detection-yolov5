@@ -22,9 +22,10 @@ Ghost 模块减少卷积计算量；CBAM 在通道和空间维度增强关键扬
 | 设备/装载状态运动判断 | `refine/PPMove.py` |
 | YOLOv5 检测框集成辅助 | `refine/refine_box.py` |
 
+当前个人推理、Web 和可视化入口按职责整理在 `examples/dust/`；早期接口和日期快照保存在 `archive/legacy/`，不作为当前复现入口。
+
 `refine` 接收每帧检测框，通过 GIoU 关联跨帧目标，维护 tentative、confirmed、deleted 状态，再按照轨迹连续性筛除不稳定检测。该实现参考并改编自 `bochinski/iou-tracker`，详细版权见 `NOTICE.md`。
 
 ## 对照实验边界
 
 本仓库保存 YOLOv5 适配版。YOLOv8 对照仓库使用相同的跟踪思想，但保留其输入接口和实验参数；两个 `refine` 目录不能互相覆盖。
-

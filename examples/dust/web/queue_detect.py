@@ -11,7 +11,7 @@ import cv2
 import multiprocessing as mp
 
 
-import yolov5_det
+from examples.dust.inference import yolov5_det
 import queue
 
 # initialize a flask object

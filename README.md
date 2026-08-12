@@ -13,7 +13,7 @@ python val.py --data data/dust.yaml --weights weights/best.pt
 python detect.py --weights weights/best.pt --source path/to/video.mp4
 ```
 
-`data/dust.yaml`、数据集和权重需要按实际实验准备，不随仓库发布。目录约定见 [LOCAL_ASSETS.md](LOCAL_ASSETS.md)，算法与源码映射见 [docs/chapter-4-algorithm.md](docs/chapter-4-algorithm.md)。论文集成入口和历史脚本见 [docs/script-inventory.md](docs/script-inventory.md)。
+`data/dust.yaml`、数据集和权重需要按实际实验准备，不随仓库发布。目录约定见 [LOCAL_ASSETS.md](LOCAL_ASSETS.md)，算法与源码映射见 [docs/chapter-4-algorithm.md](docs/chapter-4-algorithm.md)。当前个人示例位于 `examples/dust/`，旧实验快照位于 `archive/legacy/`；完整分类见 [docs/script-inventory.md](docs/script-inventory.md)。
 
 ## 来源与许可证
 

@@ -4,7 +4,7 @@ import json
 import time
 import torch
 import numpy as np
-from camera import LoadStreams, LoadImages
+from examples.dust.web.camera import LoadStreams, LoadImages
 from utils.torch_utils import select_device
 from models.experimental import attempt_load
 from utils.general import non_max_suppression, scale_coords, check_imshow
