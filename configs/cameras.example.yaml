@@ -1,0 +1,9 @@
+weights: weights/best.pt
+device: "0"
+host: 0.0.0.0
+port: 5000
+streams:
+  - id: north_gate
+    source: rtsp://camera-host.example/live/stream1
+  - id: south_gate
+    source: rtsp://camera-host.example/live/stream2
