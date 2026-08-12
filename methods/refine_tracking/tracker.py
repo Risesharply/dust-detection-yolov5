@@ -43,13 +43,8 @@ class Tracker:
 
         for track in self.tracks:
             # for each obj,  provide reference bbox  based on t-1  为空列表或refer bbox
-            print("track_id:",track.track_id )
-            print("track_GIoUs:",track.GIoUs)
-            print('------------------------------')
-            print("len:",len(track.GIoUs))
             refer = track.predict()
             self.reference.append(refer)
-        print('refer:', self.reference)
 
 
 
@@ -69,9 +64,6 @@ class Tracker:
         det_error = [0]*length
 
         matches, unmatched_tracks, unmatched_detections = giou_matching(self.reference, detections, self.sigma_giou)
-        print('match:',matches)
-        print('unmatch:', unmatched_tracks)
-        print('unmatch_det:',unmatched_detections )
         # Update track set.
         #匹配成功，添加det到track.location
         if matches != []:
@@ -89,7 +81,6 @@ class Tracker:
 
         self.tracks = [t for t in self.tracks if not t.is_deleted()]
 
-        print('error:',det_error)
         remove_indices = self.filter_detections(det_error,self.sigma_error)
         return remove_indices
 
@@ -97,9 +88,6 @@ class Tracker:
 
         #matches=[(1,3,giou),..] 其他是[1,3,4,..]
         matches, unmatched_tracks, unmatched_detections = giou_matching(self.reference, detections, self.sigma_giou)
-        print('match:',matches)
-        print('unmatch:', unmatched_tracks)
-        print('unmatch_det:',unmatched_detections )
         # Update track set.
         #匹配成功，添加det到track.location
         if matches != []:
@@ -125,7 +113,6 @@ class Tracker:
             result.append((track.track_id, workState))
 
         #返回轨迹id 轨迹作业情况
-        print('result:',result)
 
         return result
 

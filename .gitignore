@@ -40,6 +40,8 @@ results*.csv
 # Dust-detection research workspace (local-only assets)
 /best.pt
 /weights/
+configs/*.local.yaml
+configs/*.local.yml
 /heatdata/
 /runs/
 /result/
